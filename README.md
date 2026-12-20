@@ -4,7 +4,7 @@
 
 **软件名称、EXE 文件属性和启动项名称始终使用英文 Brightness；菜单、提示和使用说明使用简体中文。**
 
-[下载最新版](https://github.com/Ktclat/brightness/releases/latest) · [MIT 协议](LICENSE)
+[下载最新版](https://github.com/Ktclat/brightness/releases/latest) · [MITNC-1.0](LICENSE)
 
 ## 使用
 
@@ -72,10 +72,12 @@ $LASTEXITCODE
 .\package.ps1
 ```
 
-使用自定义入口和 `-nostdlib`，仅依赖 Windows 系统 DLL。构建输出 `Brightness.exe`；打包结果包含 ZIP、独立 EXE 和 SHA-256 校验文件。图标和生成脚本同样使用 MIT 协议。
+使用自定义入口和 `-nostdlib`，仅依赖 Windows 系统 DLL。构建输出 `Brightness.exe`；打包结果包含 ZIP、独立 EXE 和 SHA-256 校验文件。本项目自有图标和生成脚本适用 MITNC-1.0。
 
 GitHub Actions 自动构建、检查依赖及英文软件名称元数据，并发布 `v1.3.1`，不覆盖已有 Release。
 
 ## 验证范围
 
 本机已验证硬件亮度读写、恢复 100%、单实例、驻留退出、自启写入/删除及旧版启动项清理。完整鼠标菜单、实际拔插、睡眠和重启场景尚未全流程验证。
+
+本仓库中 Ktclat 有权重新授权的原创内容，自本次变更起采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE，排除 Anthropic 及其相关方，不是 OSI 开源许可证）。第三方内容仍适用各自原许可；已按 MIT 发布的历史版本不受影响。
